@@ -4,6 +4,6 @@ The player has a choice between three years when the gameplay may begin: 1945 (s
 It is necessary that an adequate speed of the flow of time be found and it seems useful to include the possibility of time acceleration as well. The speed of 1 in-game day per 1 second seems proportionate, in this case a short game would take on the average 45 minutes or so to finish, a middle game would take around an hour and a half and a long game almost 2 hours (not counting freezing of time and different ways of retardation or acceleration thereof).
 
 ## Difficulty
-The game has 3 degrees of difficulty: novice, intermediate and difficult. It influences prices and the probability of random events or event with a determined probability, as well as the speed of construction of the dam and buildings in general.
+The game has 3 degrees of difficulty: novice, intermediate and difficult. It influences prices and the probability of random events or events with a determined probability, as well as the speed of construction of the dam and buildings in general.
 
 To give an example, an event comes up (inspired by the events of 1948) where one of the inhabitants tells the player that he has a plan to sabotage the dam’s construction, in particular to cause a malfunction of the concrete pumps. In an easy game, the probability of success would be 95%, in a normal game 75% and in a hard game 50%. On the contrary, the probability of getting caught in the act (with consequences for the player) would be 1% playing on the easy difficulty, 5% on the normal difficulty and 25% in a hard game.
